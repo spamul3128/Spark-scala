@@ -1,0 +1,12 @@
+product_id,product_name,category,price,stock_quantity,supplier
+P001,Wireless Mouse,Electronics,75.00,500,TechSupply Co
+P002,USB-C Hub,Electronics,81.83,350,TechSupply Co
+P003,Mechanical Keyboard,Electronics,89.99,200,KeyMaster Inc
+P004,Monitor Stand,Furniture,99.99,150,OfficePro Ltd
+P005,Desk Lamp,Furniture,32.00,400,OfficePro Ltd
+P006,Laptop Backpack,Accessories,59.99,600,BagWorld Inc
+P007,Webcam HD,Electronics,45.00,300,TechSupply Co
+P008,Ergonomic Chair,Furniture,349.99,100,OfficePro Ltd
+P009,Noise Cancelling Headphones,Electronics,199.99,250,AudioMax Corp
+P010,Standing Desk,Furniture,499.99,75,OfficePro Ltd
+

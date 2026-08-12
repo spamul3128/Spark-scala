@@ -1,0 +1,27 @@
+id,name,age,department,salary,city,join_date
+1,Alice Johnson,32,Engineering,95000,San Francisco,2019-03-15
+2,Bob Smith,28,Marketing,72000,New York,2020-06-01
+3,Charlie Brown,45,Engineering,120000,San Francisco,2015-01-20
+4,Diana Prince,35,Sales,88000,Chicago,2018-07-12
+5,Eve Williams,29,Engineering,98000,San Francisco,2021-02-28
+6,Frank Miller,41,Marketing,85000,New York,2016-09-05
+7,Grace Lee,33,Sales,92000,Chicago,2019-11-18
+8,Henry Wilson,38,Engineering,115000,San Francisco,2017-04-22
+9,Ivy Chen,26,Marketing,68000,New York,2022-01-10
+10,Jack Davis,44,Sales,105000,Chicago,2014-08-30
+11,Karen White,31,Engineering,99000,Austin,2020-03-14
+12,Leo Martinez,37,Engineering,110000,Austin,2016-12-01
+13,Mia Taylor,27,Marketing,71000,New York,2021-09-22
+14,Nathan Harris,42,Sales,97000,Chicago,2015-06-15
+15,Olivia Clark,34,Engineering,102000,San Francisco,2018-10-08
+16,Peter Anderson,30,Marketing,75000,Austin,2020-11-30
+17,Quinn Thomas,39,Sales,93000,New York,2017-02-14
+18,Rachel Moore,36,Engineering,108000,Austin,2016-05-20
+19,Sam Jackson,25,Marketing,65000,Chicago,2022-04-01
+20,Tina Robinson,43,Sales,100000,San Francisco,2014-12-10
+21,Uma Patel,29,Engineering,96000,Austin,2021-07-19
+22,Victor Young,46,Engineering,125000,San Francisco,2013-03-05
+23,Wendy King,32,Marketing,78000,New York,2019-08-25
+24,Xavier Scott,40,Sales,99000,Chicago,2015-11-12
+25,Yolanda Adams,28,Engineering,94000,Austin,2021-01-06
+
